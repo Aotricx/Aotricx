@@ -20,13 +20,13 @@ Run OpenAI's GPT models inside Claude Code on the ChatGPT subscription you alrea
 
 The same proxy rebuilt on the Rust standard library alone. Zero third-party crates: TLS 1.3, HTTP/1.1, JSON and the tokenizer are written in-house, and the release binary is about 3.8 MB.
 
-### [PiPlayer](https://github.com/Aotricx/Raspberry-Pi-Music-Visualizer) · C · GLSL
+### [PiPlayer](https://github.com/Aotricx/PiPlayer) · C · GLSL
 
 Turns a Raspberry Pi 5, a screen and a speaker into a music player with live visuals. Cast from YouTube Music, Spotify Connect, AirPlay, Bluetooth or DLNA, and it reacts to whatever's playing. Mix 45 visualizers with 48 backgrounds (66 built-in presets). It boots straight into the visualizer, with no desktop.
 
-<a href="https://github.com/Aotricx/Raspberry-Pi-Music-Visualizer"><img src="assets/piplayer-orb.gif" alt="PiPlayer's Classic preset: an audio-reactive nebula orb, with the track title and album art along the bottom" width="100%"></a>
+<a href="https://github.com/Aotricx/PiPlayer"><img src="assets/piplayer-orb.gif" alt="PiPlayer's Classic preset: an audio-reactive nebula orb, with the track title and album art along the bottom" width="100%"></a>
 
-<sub>Output from the real renderer (orb/orb.c), recorded headless. <a href="https://github.com/Aotricx/Raspberry-Pi-Music-Visualizer/blob/main/docs/GALLERY.md">See all 66 presets →</a></sub>
+<sub>Output from the real renderer (orb/orb.c), recorded headless. <a href="https://github.com/Aotricx/PiPlayer/blob/main/docs/GALLERY.md">See all 66 presets →</a></sub>
 
 ## Tools I use
 
