@@ -20,6 +20,10 @@ Run OpenAI's GPT models inside Claude Code on the ChatGPT subscription you alrea
 
 The same proxy rebuilt on the Rust standard library alone. Zero third-party crates: TLS 1.3, HTTP/1.1, JSON and the tokenizer are written in-house, and the release binary is about 3.8 MB.
 
+### [Raspberry Pi Music Visualizer](https://github.com/Aotricx/Raspberry-Pi-Music-Visualizer) · GLSL
+
+A Raspberry Pi 5 appliance: an audio-reactive nebula orb on any screen, plus YouTube Music casting, AirPlay and Bluetooth. No desktop, no browser.
+
 ## Tools I use
 
 Go · Rust · TypeScript · Electron · Google Cloud · Firebase · GitHub Actions · Claude Code · Codex
